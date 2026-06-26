@@ -1,0 +1,19 @@
+{
+  "pulsar_host": "pulsar://pulsar-cluster01-slb:6650",
+  "subscription": "bigdata_zhike_only",
+  "topic": "persistent://zhongtai/reminder/order_jd_all",
+  "timeout_millis": "5000",
+  "flush_interval": "30",
+  "insert_batch_num": "20000",
+  "logger_class_name": "jd_order_all_clickhouse",
+  "raw_parser": "rawdata_parser.jd_parser.zhike_only.jd_order_event_trade_worker_parser",
+  "base_path": "/data2/tmp/pulsar_receiver_data/data_dir/jd_order_all",
+  "clickhouse_sql": "insert into buffer.order_event_buffer values",
+  "clickhouse_host": "10.248.33.23",
+  "clickhouse_port": "9000",
+  "clickhouse_alt_hosts": "",
+  "need_wal": "True",
+  "max_calls": "5000",
+  "period": "2",
+  "table_type": "clickhouse"
+}

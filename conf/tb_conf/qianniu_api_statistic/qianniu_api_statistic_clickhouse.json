@@ -1,0 +1,17 @@
+{
+  "pulsar_host": "pulsar://pulsar-cluster01-slb:6650;",
+  "subscription": "bigdata;",
+  "topic": "persistent://zhongtai/configure-tb/copy_request_to_pulsar;",
+  "timeout_millis": "5000",
+  "flush_interval":"10",
+  "need_wal": "False",
+  "insert_batch_num": "100000",
+  "logger_class_name": "qianniu_api_statistic_clickhouse",
+  "raw_parser": "rawdata_parser.qianniu_api_statistic_parser",
+  "base_path": "/data2/tmp/pulsar_receiver_data/data_dir/qianniu_api_statistic",
+  "clickhouse_sql": "insert into ods.qianniu_api_statistic_all values",
+  "clickhouse_host": "10.20.2.28",
+  "clickhouse_port": "19000",
+  "clickhouse_alt_hosts": "10.20.2.29:19000,10.20.133.149:19000",
+  "table_type": "clickhouse"
+}

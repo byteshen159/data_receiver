@@ -1,0 +1,18 @@
+{
+  "pulsar_host": "pulsar://pulsar-cluster01-slb:6650",
+  "subscription": "bigdata_refund_tb",
+  "topic": "persistent://bi/refund_tb/info",
+  "timeout_millis": "5000",
+  "flush_interval": "60",
+  "insert_batch_num": "30000",
+  "logger_class_name": "refund_tb_info_to_clickhouse",
+  "raw_parser": "rawdata_parser.tb_parser.refund_tb_info",
+  "base_path": "/data2/tmp/pulsar_receiver_data/data_dir/refund_tb_info",
+  "clickhouse_sql": "insert into buffer.reminder_refund_tb_info_buffer values",
+  "clickhouse_host": "10.20.2.130",
+  "clickhouse_port": "19000",
+  "clickhouse_alt_hosts": "10.20.2.28:19000",
+  "table_type": "clickhouse",
+  "max_calls": "30000",
+  "period": "2"
+}

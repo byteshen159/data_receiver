@@ -1,0 +1,17 @@
+{
+  "pulsar_host": "pulsar://pulsar-pro:6650",
+  "subscription": "bigdata_jd_fishpond_conversion",
+  "topic": "persistent://keban/keban-msg/order-task-pair",
+  "timeout_millis": "5000",
+  "flush_interval":"60",
+  "insert_batch_num": "50000",
+  "logger_class_name": "fishpond_conversion_clickhouse",
+  "raw_parser": "rawdata_parser.jd_parser.zhike.fishpond_conversion_parser",
+  "base_path": "/data2/tmp/pulsar_receiver_data/data_dir/fishpond_conversion_clickhouse",
+  "clickhouse_sql": "insert into buffer.fishpond_conversion_buffer values",
+  "clickhouse_host": "10.20.2.133",
+  "clickhouse_port": "19000",
+  "need_wal": "True",
+  "clickhouse_alt_hosts": "10.20.2.132:29000",
+  "table_type": "clickhouse"
+}

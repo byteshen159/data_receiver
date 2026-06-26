@@ -1,0 +1,22 @@
+{
+  "parquet_table_name": "buffer.recommend_goods_trace",
+  "pulsar_host": "pulsar://pulsar-cluster01-slb:6650;pulsar://pulsar-cluster01-slb-pre:6650",
+  "subscription": "bigdata;bigdata",
+  "topic": "persistent://recommend/log/trace;persistent://recommend/log/trace",
+  "timeout_millis": "5000",
+  "flush_interval":"600",
+  "insert_batch_num": "50000",
+  "log_dir": "/data2/tmp/pulsar_receiver_data/data_dir/recommend_goods_trace/log",
+  "log_name": "bigdata_recommend_goods_trace_pulsar_to_parquet.log",
+  "recovery_file_name": "recommend_goods_trace_recovery_data_",
+  "recovery_file_path": "/data2/tmp/pulsar_receiver_data/data_dir/recommend_goods_trace/checkpoint",
+  "logger_class_name": "recommend_goods_trace_to_parquet",
+  "original_error_data": "recommend_goods_trace_original_error_data",
+  "base_path": "/data2/tmp/pulsar_receiver_data/data_dir/recommend_goods_trace",
+  "raw_parser": "rawdata_parser.tb_parser.recommend_goods_trace_parser",
+  "hdfs_host": "zjk-bigdata002",
+  "hdfs_port": "9870",
+  "hive_table_path": "/user/hive/warehouse/",
+  "impala_host": "zjk-bigdata008",
+  "table_type": "parquet"
+}

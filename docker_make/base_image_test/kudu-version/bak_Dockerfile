@@ -1,0 +1,23 @@
+FROM centos:7
+
+COPY ./kudu.repo /etc/yum.repos.d/
+
+RUN yum -y install python36 && yum -y install  python36-devel  && yum -y install gcc gcc-c++ \
+&& yum -y install cyrus-sasl cyrus-sasl-devel cyrus-sasl-lib &&   yum -y install kudu-client-devel kudu-client0 \
+&& pip3 install --upgrade pip  -i https://pypi.tuna.tsinghua.edu.cn/simple  --default-timeout=100 \
+&& pip3 install Cython  -i https://pypi.tuna.tsinghua.edu.cn/simple  --default-timeout=100 \
+&& pip3 install kudu-python==1.2.0 -i https://pypi.tuna.tsinghua.edu.cn/simple  --default-timeout=100 \
+&& pip3 install numpy -i https://pypi.tuna.tsinghua.edu.cn/simple  --default-timeout=100\
+&& pip3 install pulsar_client -i https://pypi.tuna.tsinghua.edu.cn/simple --default-timeout=100\
+&& pip3 install impyla -i https://pypi.tuna.tsinghua.edu.cn/simple --default-timeout=100\
+&& pip3 install pandas -i https://pypi.tuna.tsinghua.edu.cn/simple --default-timeout=100\
+&& pip3 install hdfs -i https://pypi.tuna.tsinghua.edu.cn/simple --default-timeout=100\
+&& pip3 install clickhouse_driver -i https://pypi.tuna.tsinghua.edu.cn/simple --default-timeout=100\
+&& pip3 install pandahouse -i https://pypi.tuna.tsinghua.edu.cn/simple --default-timeout=100\
+&& pip3 install fastparquet -i https://pypi.tuna.tsinghua.edu.cn/simple --default-timeout=100\
+&& mkdir -p  /code_workplace && mkdir -p  /data_dir
+
+
+# COPY ./test.py /workplace
+# WORKDIR
+# CMD ["python" "/workplace/test.py"]

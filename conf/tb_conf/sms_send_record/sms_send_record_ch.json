@@ -1,0 +1,17 @@
+{
+  "pulsar_host": "pulsar://pulsar-cluster01-slb:6650",
+  "subscription": "bigdata_sms_send_record_ch",
+  "topic": "persistent://marketing/sms-gate/sms-send-record",
+  "timeout_millis": "5000",
+  "flush_interval": "30",
+  "insert_batch_num": "30000",
+  "logger_class_name": "bigdata_sms_send_record_pulsar_to_ch",
+  "base_path": "/data2/tmp/pulsar_receiver_data/data_dir/sms_send_record_ch",
+  "raw_parser": "rawdata_parser.tb_parser.sms_send_record_ch_parser",
+  "clickhouse_sql": "insert into buffer.sms_send_record_buffer values",
+  "clickhouse_host": "10.20.2.29",
+  "clickhouse_port": "19000",
+  "clickhouse_alt_hosts": "10.20.2.28:19000",
+  "table_type": "clickhouse",
+  "need_wal": "False"
+}

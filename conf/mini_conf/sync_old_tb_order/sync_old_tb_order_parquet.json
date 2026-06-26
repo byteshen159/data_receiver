@@ -1,0 +1,17 @@
+{
+  "parquet_table_name": "test.tb_order",
+  "pulsar_host": "pulsar://pulsar-cluster01-slb:6650;pulsar://pulsar-cluster01-slb-pre:6650",
+  "subscription": "bigdata_mini;bigdata_mini",
+  "topic": "persistent://reminder/tmc/sync_old_order_tb;persistent://reminder/tmc/sync_old_order_tb",
+  "timeout_millis": "5000",
+  "flush_interval": "60",
+  "insert_batch_num": "50000",
+  "logger_class_name": "sync_old_tb_order_parq",
+  "raw_parser": "rawdata_parser.tb_mini_parser.sync_old_tb_order_parser",
+  "base_path": "/data2/tmp/pulsar_receiver_data/data_dir/sync_old_tb_order",
+  "hdfs_host": "v1mini-bigdata-002;v1mini-bigdata-003",
+  "hdfs_port": "9870",
+  "hive_table_path": "/user/hive/warehouse/",
+  "impala_host": "v1mini-bigdata-002",
+  "table_type": "parquet"
+}

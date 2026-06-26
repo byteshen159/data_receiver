@@ -1,0 +1,16 @@
+{
+  "pulsar_host": "pulsar://pulsar-cluster01-slb:6650",
+  "subscription": "bigdata_ks_order_history",
+  "topic": "persistent://reminder/trade/history_order_ks_keban_sync",
+  "timeout_millis": "5000",
+  "flush_interval":"10",
+  "insert_batch_num": "5000",
+  "logger_class_name": "ks_order_history_to_clickhouse",
+  "raw_parser": "rawdata_parser.ks_parser.zhike.ks_order_history_parser",
+  "base_path": "/data2/tmp/pulsar_receiver_data/data_dir/ks_order_history",
+  "clickhouse_sql": "insert into buffer.order_event_buffer values",
+  "clickhouse_host": "10.20.133.175",
+  "clickhouse_port": "9000",
+  "clickhouse_alt_hosts": "",
+  "table_type": "clickhouse"
+}

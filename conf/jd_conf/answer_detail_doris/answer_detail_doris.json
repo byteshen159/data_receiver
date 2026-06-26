@@ -1,0 +1,18 @@
+  {
+    "pulsar_host": "pulsar://pulsar-pro:6650",
+    "subscription": "bigdata_answer_detail_doris",
+    "topic": "persistent://rs/dialog/answer_detail",
+    "timeout_millis": "5000",
+    "flush_interval": "30",
+    "insert_batch_num": "50000",
+    "logger_class_name": "answer_detail_to_doris",
+    "raw_parser": "rawdata_parser.jd_parser.answer_detail_parser",
+    "base_path": "/data2/tmp/pulsar_receiver_data/data_dir/answer_detail_doris",
+    "doris_table": "ods.answer_details",
+    "doris_url": "10.20.111.236:8030,10.20.111.227:8030,10.20.111.226:8030",
+    "table_type": "doris",
+    "doris_user": "zhike",
+    "doris_password": "FeCTetnAombr",
+    "doris_database": "ods",
+    "need_wal": "False"
+  }

@@ -1,0 +1,16 @@
+{
+  "pulsar_host": "pulsar://pulsar-cluster01-slb:6650",
+  "subscription": "bigdata",
+  "topic": "persistent://marketing/corprs/send",
+  "timeout_millis": "5000",
+  "flush_interval": "60",
+  "insert_batch_num": "30000",
+  "logger_class_name": "market_corprobot_msg_send",
+  "raw_parser": "rawdata_parser.tb_parser.market_corprobot_msg_send_parser",
+  "base_path": "/data2/tmp/pulsar_receiver_data/data_dir/market_corprobot_msg_send",
+  "clickhouse_sql": "insert into ods.market_corprs_msg_send_all values",
+  "clickhouse_host": "10.20.2.130",
+  "clickhouse_port": "19000",
+  "clickhouse_alt_hosts": "10.20.2.29:19000",
+  "table_type": "clickhouse"
+}

@@ -1,0 +1,17 @@
+{
+  "pulsar_host": "pulsar://pulsar-cluster01-slb:6650;pulsar://pulsar-cluster01-slb-pre:6650",
+  "subscription": "bigdata_xdrs_logs;bigdata_xdrs_logs",
+  "topic": "persistent://rs/dialog/assistant_transfer_detail",
+  "timeout_millis": "5000",
+  "flush_interval": "30",
+  "insert_batch_num": "50000",
+  "logger_class_name": "assistant_transfer_detail_to_clickhouse",
+  "raw_parser": "rawdata_parser.tb_mini_parser.assistant_transfer_detail_parser",
+  "base_path": "/data2/tmp/pulsar_receiver_data/data_dir/assistant_transfer_detail",
+  "clickhouse_sql": "insert into buffer.assistant_transfer_detail_buffer values",
+  "clickhouse_host": "10.22.113.169",
+  "clickhouse_port": "19000",
+  "clickhouse_alt_hosts": "10.22.113.173:19000,10.22.113.168:19000",
+  "table_type": "clickhouse",
+  "need_wal": "True"
+}

@@ -1,0 +1,16 @@
+{
+  "pulsar_host": "pulsar://pulsar-cluster01-slb:6650;pulsar://pulsar-cluster01-slb-pre:6650",
+  "subscription": "bigdata_history_order_to_user_act;bigdata_history_order_to_user_act",
+  "topic": "persistent://reminder/tmc/order_tb_sync;persistent://reminder/tmc/order_tb_sync",
+  "timeout_millis": "5000",
+  "flush_interval": "10",
+  "insert_batch_num": "100000",
+  "logger_class_name": "history_order_user_act",
+  "base_path": "/data2/tmp/pulsar_receiver_data/data_dir/history_order_user_act",
+  "raw_parser": "rawdata_parser.history_order_user_act_parser",
+  "clickhouse_sql": "insert into dwd.user_act_dis values",
+  "clickhouse_host": "10.20.133.162",
+  "clickhouse_port": "19000",
+  "clickhouse_alt_hosts": "10.20.133.160:19000,10.20.133.161:19000",
+  "table_type": "clickhouse"
+}

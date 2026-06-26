@@ -1,0 +1,17 @@
+{
+  "parquet_table_name": "ods.jd_goods_question",
+   "pulsar_host": "pulsar://pulsar-cluster01-slb:6650",
+  "subscription": "bigdata_jd_goods_question",
+  "topic": "persistent://rs/dialog/goods_tb",
+  "timeout_millis": "5000",
+  "flush_interval": "30",
+  "insert_batch_num": "30000",
+  "logger_class_name": "jd_goods_question_to_parquet",
+  "base_path": "/data2/tmp/pulsar_receiver_data/data_dir/jd_goods_question",
+  "raw_parser": "rawdata_parser.tb_parser.jd_goods_question_parser",
+  "hdfs_host": "zjk-bigdata002;jstzjk-002131-prod-tb-docker-bigdata",
+  "hdfs_port": "9870",
+  "hive_table_path": "/user/hive/warehouse/",
+  "impala_host": "jstzjk-002133-prod-tb-bigdata-bigdata",
+  "table_type": "parquet"
+}

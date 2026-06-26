@@ -1,0 +1,17 @@
+{
+  "parquet_table_name": "buffer.web_log_parquet",
+  "pulsar_host": "pulsar://pulsar-cluster01-slb:6650",
+  "subscription": "bigdata",
+  "topic": "persistent://zhongtai/event_track/webapp",
+  "timeout_millis": "5000",
+  "flush_interval": "60",
+  "insert_batch_num": "30000",
+  "logger_class_name": "web_log_to_parquet",
+  "base_path": "/data2/tmp/pulsar_receiver_data/data_dir/web_log",
+  "raw_parser": "rawdata_parser.tb_parser.web_log_parser",
+  "hdfs_host": "zjk-bigdata002;jstzjk-002131-prod-tb-docker-bigdata",
+  "hdfs_port": "9870",
+  "hive_table_path": "/user/hive/warehouse/",
+  "impala_host": "jstzjk-002133-prod-tb-bigdata-bigdata",
+  "table_type": "parquet"
+}

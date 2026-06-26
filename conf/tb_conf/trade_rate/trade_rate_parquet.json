@@ -1,0 +1,17 @@
+{
+  "parquet_table_name": "buffer.trade_rate",
+  "pulsar_host": "pulsar://pulsar-cluster01-slb:6650",
+  "subscription": "bigdata",
+  "topic": "persistent://marketing/taobao/orderrate",
+  "timeout_millis": "5000",
+  "flush_interval": "60",
+  "insert_batch_num": "30000",
+  "logger_class_name": "trade_rate_to_parquet",
+  "base_path": "/data2/tmp/pulsar_receiver_data/data_dir/trade_rate",
+  "raw_parser": "rawdata_parser.tb_parser.trade_rate_parser",
+  "hdfs_host": "zjk-bigdata002",
+  "hdfs_port": "9870",
+  "hive_table_path": "/user/hive/warehouse/",
+  "impala_host": "zjk-bigdata008",
+  "table_type": "parquet"
+}

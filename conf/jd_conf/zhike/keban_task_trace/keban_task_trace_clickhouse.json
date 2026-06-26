@@ -1,0 +1,17 @@
+{
+  "pulsar_host": "pulsar://pulsar-pro:6650",
+  "subscription": "bigdata_jd_task_trace",
+  "topic": "persistent://keban/keban-msg/task-trace",
+  "timeout_millis": "5000",
+  "flush_interval": "60",
+  "insert_batch_num": "40000",
+  "logger_class_name": "keban_task_trace_clickhouse",
+  "raw_parser": "rawdata_parser.jd_parser.zhike.keban_task_trace_parser",
+  "base_path": "/data2/tmp/pulsar_receiver_data/data_dir/keban_task_trace",
+  "clickhouse_sql": "insert into ods.keban_task_trace_all values",
+  "clickhouse_host": "10.20.133.149",
+  "clickhouse_port": "19000",
+  "need_wal": "True",
+  "clickhouse_alt_hosts": "10.20.2.28:19000",
+  "table_type": "clickhouse"
+}

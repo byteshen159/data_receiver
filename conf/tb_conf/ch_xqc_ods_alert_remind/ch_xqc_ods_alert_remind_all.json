@@ -1,0 +1,18 @@
+{
+  "pulsar_host": "pulsar://pulsar-cluster01-slb:6650",
+  "topic": "persistent://qc/event/alert_remind",
+  "subscription": "bigdata_xqc_tb",
+  "timeout_millis": "5000",
+  "flush_interval": "20",
+  "insert_batch_num": "30000",
+  "logger_class_name": "ch_xqc_ods_alert_remind_all",
+  "raw_parser": "rawdata_parser.tb_parser.xqc_ods_alert_remind_ch",
+  "base_path": "/data2/tmp/pulsar_receiver_data/data_dir/xqc_ods_alert_remind_ch",
+  "clickhouse_sql": "insert into buffer.xqc_ods_alert_remind_buffer values",
+  "clickhouse_host": "10.20.2.130",
+  "clickhouse_port": "19000",
+  "clickhouse_alt_hosts": "10.20.2.28:19000",
+  "table_type": "clickhouse",
+  "max_calls": "30000",
+  "period": "2"
+}

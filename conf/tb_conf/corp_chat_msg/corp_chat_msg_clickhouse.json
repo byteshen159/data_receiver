@@ -1,0 +1,17 @@
+{
+  "pulsar_host": "pulsar://pulsar-cluster01-slb:6650",
+  "subscription": "bigdata",
+  "topic": "persistent://marketing/corpzhike/corp_chat_msg",
+  "timeout_millis": "5000",
+  "flush_interval":"60",
+  "insert_batch_num": "30000",
+  "logger_class_name": "corp_chat_msg",
+  "raw_parser": "rawdata_parser.tb_parser.corp_chat_msg_parser",
+  "base_path": "/data2/tmp/pulsar_receiver_data/data_dir/corp_chat_msg",
+  "need_wal": "True",
+  "clickhouse_sql": "insert into ods.corp_chat_msg_all values",
+  "clickhouse_host": "10.20.2.130",
+  "clickhouse_port": "19000",
+  "clickhouse_alt_hosts": "10.20.2.29:19000",
+  "table_type": "clickhouse"
+}

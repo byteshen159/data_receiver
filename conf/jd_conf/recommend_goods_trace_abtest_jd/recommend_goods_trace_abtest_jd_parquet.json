@@ -1,0 +1,17 @@
+{
+  "parquet_table_name": "buffer.recommend_goods_trace_abtest",
+  "pulsar_host": "pulsar://pulsar-pro:6650",
+  "subscription": "bigdata_abtest_jd",
+  "topic": "persistent://recommend/log/trace",
+  "timeout_millis": "5000",
+  "flush_interval": "60",
+  "insert_batch_num": "50000",
+  "logger_class_name": "recommend_goods_trace_to_parquet",
+  "base_path": "/data4/tmp/pulsar_receiver_data/data_dir/recommend_goods_trace_abtest",
+  "raw_parser": "rawdata_parser.jd_parser.recommend_goods_trace_abtest_parser",
+  "hdfs_host": "yd-bigdata-01",
+  "hdfs_port": "9870",
+  "hive_table_path": "/user/hive/warehouse/",
+  "impala_host": "yd-bigdata-01",
+  "table_type": "parquet"
+}

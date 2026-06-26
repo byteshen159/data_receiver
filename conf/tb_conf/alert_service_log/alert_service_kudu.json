@@ -1,0 +1,15 @@
+{
+  "kudu_host_master": "zjk-bigdata002",
+  "kudu_table_name": "impala::ods.alert",
+  "kudu_port": "7051",
+  "pulsar_host": "pulsar://pulsar-cluster01-slb:6650;",
+  "subscription": "bigdata;",
+  "topic": "persistent://log_server/log/alert_record;",
+  "timeout_millis": "5000",
+  "flush_interval":"30",
+  "insert_batch_num": "30000",
+  "logger_class_name": "bigdata_alert_pulsar_to_kudu",
+  "base_path": "/data2/tmp/pulsar_receiver_data/data_dir/alert_service",
+  "raw_parser": "rawdata_parser.tb_parser.alert_service_parser",
+  "table_type": "kudu"
+}

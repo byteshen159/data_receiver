@@ -1,0 +1,17 @@
+{
+  "parquet_table_name": "ods.jd_order",
+  "pulsar_host": "pulsar://pulsar-cluster01-slb:6650",
+  "subscription": "bigdata_jd_order_impala",
+  "topic": "persistent://zhongtai/reminder/rmd-trade-jd",
+  "timeout_millis": "5000",
+  "flush_interval": "60",
+  "insert_batch_num": "30000",
+  "logger_class_name": "jd_order_to_parquet_impala",
+  "base_path": "/data2/tmp/pulsar_receiver_data/data_dir/jd_order_impala",
+  "raw_parser": "rawdata_parser.jd_parser.jd_order_parser_impala",
+  "hdfs_host": "zjk-bigdata002;jstzjk-002131-prod-tb-docker-bigdata",
+  "hdfs_port": "9870",
+  "hive_table_path": "/user/hive/warehouse/",
+  "impala_host": "jstzjk-002133-prod-tb-bigdata-bigdata",
+  "table_type": "parquet"
+}

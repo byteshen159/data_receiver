@@ -1,0 +1,18 @@
+{
+  "parquet_table_name": "ods.qn_new_rules_logs",
+  "pulsar_host": "pulsar://pulsar-cluster01-slb:6650",
+  "subscription": "bigdata_qn_new_rules_logs_parquet",
+  "topic": "persistent://rs/dialog/chat_clean",
+  "timeout_millis": "5000",
+  "flush_interval": "60",
+  "insert_batch_num": "30000",
+  "need_wal": "False",
+  "logger_class_name": "bigdata_qn_new_rules_logs_parquet",
+  "base_path": "/data2/tmp/pulsar_receiver_data/data_dir/qn_new_rules_logs_parquet",
+  "raw_parser": "rawdata_parser.tb_mini_parser.qn_new_rules_logs_parser_parquet",
+  "hdfs_host": "v1mini-bigdata-002;v1mini-bigdata-003",
+  "hdfs_port": "9870",
+  "hive_table_path": "/user/hive/warehouse/",
+  "impala_host": "v1mini-bigdata-002",
+  "table_type": "parquet"
+}

@@ -1,0 +1,17 @@
+{
+  "pulsar_host": "pulsar://pulsar-pro:6650",
+  "subscription": "bigdata_jd_sms_feedback",
+  "topic": "persistent://xcrm/message-center/sms-feedback",
+  "timeout_millis": "5000",
+  "flush_interval": "30",
+  "insert_batch_num": "5000",
+  "logger_class_name": "bigdata_ks_sms_feedback",
+  "base_path": "/data4/receiver_data/pulsar_receiver_data/data_dir/sms_feedback",
+  "raw_parser": "rawdata_parser.jd_parser.jd_sms_feedback_parser",
+  "clickhouse_sql": "insert into ods.sms_feedback_all values",
+  "clickhouse_host": "10.0.0.9",
+  "clickhouse_port": "9900",
+  "clickhouse_alt_hosts": "",
+  "table_type": "clickhouse",
+  "need_wal": "True"
+}

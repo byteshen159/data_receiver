@@ -1,0 +1,17 @@
+{
+  "pulsar_host": "pulsar://pulsar-pro:6650;",
+  "subscription": "bigdata_jd_xdata;",
+  "topic": "persistent://zhongtai/reminder/rmd-trade-jd;",
+  "timeout_millis": "5000",
+  "flush_interval": "60",
+  "insert_batch_num": "50000",
+  "logger_class_name": "jd_pub_ods_order",
+  "raw_parser": "rawdata_parser.jd_parser.jd_pub_ods_order_parser",
+  "base_path": "/data2/tmp/pulsar_receiver_data/data_dir/jd_pub_ods_order",
+  "clickhouse_sql": "insert into buffer.pub_ods_order_buffer values",
+  "clickhouse_host": "10.20.2.130",
+  "clickhouse_port": "19000",
+  "need_wal": "False",
+  "clickhouse_alt_hosts": "10.20.133.149:19000",
+  "table_type": "clickhouse"
+}

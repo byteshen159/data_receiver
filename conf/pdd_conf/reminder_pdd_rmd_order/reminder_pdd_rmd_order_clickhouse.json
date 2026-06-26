@@ -1,0 +1,19 @@
+{
+  "pulsar_host": "pulsar://pulsar-cluster01-slb:6650",
+  "topic": "persistent://reminder/pdd/rmd-order",
+  "subscription": "bigdata_pdd",
+  "timeout_millis": "5000",
+  "flush_interval": "60",
+  "insert_batch_num": "50000",
+  "logger_class_name": "reminder_pdd_rmd_order_clickhouse",
+  "raw_parser": "rawdata_parser.pdd_parser.reminder_pdd_rmd_order_clickhouse_parser",
+  "base_path": "/data2/tmp/pulsar_receiver_data/data_dir/reminder_pdd_rmd_order_clickhouse",
+  "clickhouse_sql": "insert into buffer.ods_pdd_order_event_buffer values",
+  "clickhouse_host": "10.20.2.130",
+  "clickhouse_port": "19000",
+  "clickhouse_alt_hosts": "10.20.133.149:19000",
+  "table_type": "clickhouse",
+  "max_calls": "30000",
+  "period": "2",
+  "need_wal": "True"
+}

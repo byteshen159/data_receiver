@@ -1,0 +1,17 @@
+{
+  "pulsar_host": "pulsar://pulsar-cluster01-slb:6650",
+  "subscription": "bigdata_test_robot",
+  "topic": "persistent://rs/dialog/test_robot_statistics",
+  "timeout_millis": "5000",
+  "flush_interval": "30",
+  "insert_batch_num": "50000",
+  "logger_class_name": "test_robot_to_clickhouse",
+  "raw_parser": "rawdata_parser.tb_mini_parser.test_robot_parser",
+  "base_path": "/data2/tmp/pulsar_receiver_data/data_dir/test_robot",
+  "clickhouse_sql": "insert into buffer.test_robot_buffer values",
+  "clickhouse_host": "10.22.113.169",
+  "clickhouse_port": "19000",
+  "clickhouse_alt_hosts": "10.22.113.173:19000,10.22.113.168:19000",
+  "table_type": "clickhouse",
+  "need_wal": "True"
+}

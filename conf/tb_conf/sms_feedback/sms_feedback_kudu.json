@@ -1,0 +1,16 @@
+{
+  "kudu_host_master": "zjk-bigdata002",
+  "kudu_table_name": "impala::buffer.sms_feedback",
+  "kudu_port": "7051",
+  "pulsar_host": "pulsar://pulsar-cluster01-slb:6650",
+  "subscription": "bigdata",
+  "topic": "persistent://marketing/sms-gate/sms-feedback",
+  "timeout_millis": "5000",
+  "flush_interval": "30",
+  "insert_batch_num": "30000",
+  "logger_class_name": "bigdata_sms_feedback_pulsar_to_kudu",
+  "original_error_data": "sms_feedback_original_error_data",
+  "base_path": "/data2/tmp/pulsar_receiver_data/data_dir/sms_feedback",
+  "raw_parser": "rawdata_parser.tb_parser.sms_feedback_parser",
+  "table_type": "kudu"
+}

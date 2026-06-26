@@ -1,0 +1,18 @@
+{
+  "parquet_table_name": "fishpond.send_instance",
+  "pulsar_host": "pulsar://pulsar-cluster01-slb:6650",
+  "subscription": "bigdata_send_instance",
+  "topic": "persistent://marketing/fishpond/send-trace",
+  "timeout_millis": "5000",
+  "flush_interval": "60",
+  "insert_batch_num": "50000",
+  "logger_class_name": "send_instance_to_parquet",
+  "base_path": "/data2/tmp/pulsar_receiver_data/data_dir/send_instance",
+  "raw_parser": "rawdata_parser.tb_parser.fishpond_send_instance_parser",
+  "hdfs_host": "zjk-bigdata002",
+  "hdfs_port": "9870",
+  "hive_table_path": "/user/hive/warehouse/",
+  "impala_host": "zjk-bigdata008",
+  "table_type": "parquet",
+  "need_wal": "True"
+}

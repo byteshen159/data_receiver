@@ -1,0 +1,16 @@
+{
+  "pulsar_host": "pulsar://pulsar-pro:6650",
+  "subscription": "bigdata_zhike_only",
+  "topic": "persistent://keban/keban-msg/complain-event",
+  "timeout_millis": "5000",
+  "flush_interval": "60",
+  "insert_batch_num": "20000",
+  "logger_class_name": "complain_tags_clickhouse",
+  "raw_parser": "rawdata_parser.jd_parser.zhike.complain_tags_parser",
+  "base_path": "/data2/tmp/pulsar_receiver_data/data_dir/complain_tags_clickhouse",
+  "clickhouse_sql": "insert into buffer.complain_tags_buffer values",
+  "clickhouse_host": "10.20.133.173",
+  "clickhouse_port": "19000",
+  "clickhouse_alt_hosts": "",
+  "table_type": "clickhouse"
+}

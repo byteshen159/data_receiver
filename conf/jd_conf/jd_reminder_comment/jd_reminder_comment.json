@@ -1,0 +1,17 @@
+{
+  "parquet_table_name": "ods.jd_reminder_comment",
+   "pulsar_host": "pulsar://pulsar-pro:6650",
+  "subscription": "bigdata_jd_reminder_comment",
+  "topic": "persistent://marketing/jd/orderrate",
+  "timeout_millis": "5000",
+  "flush_interval": "30",
+  "insert_batch_num": "30000",
+  "logger_class_name": "jd_reminder_comment_to_parquet",
+  "base_path": "/data2/tmp/pulsar_receiver_data/data_dir/jd_reminder_comment",
+  "raw_parser": "rawdata_parser.jd_parser.jd_reminder_comment_parser",
+  "hdfs_host": "zjk-bigdata002;jstzjk-002131-prod-tb-docker-bigdata",
+  "hdfs_port": "9870",
+  "hive_table_path": "/user/hive/warehouse/",
+  "impala_host": "jstzjk-002133-prod-tb-bigdata-bigdata",
+  "table_type": "parquet"
+}

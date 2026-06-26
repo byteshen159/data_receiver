@@ -1,0 +1,18 @@
+{
+  "pulsar_host": "pulsar://pulsar-cluster01-slb:6650",
+  "subscription": "bigdata_doris",
+  "topic": "persistent://marketing/jd/orderrate",
+  "timeout_millis": "5000",
+  "flush_interval": "30",
+  "insert_batch_num": "30000",
+  "logger_class_name": "reminder_comment_doris",
+  "raw_parser": "rawdata_parser.jd_parser.reminder_comment_doris_parser",
+  "base_path": "/data2/tmp/pulsar_receiver_data/data_dir/reminder_comment_doris",
+  "doris_table": "ods.reminder_comment",
+  "doris_url": "10.20.111.236:8030,10.20.111.227:8030,10.20.111.226:8030",
+  "table_type": "doris",
+  "doris_user": "bigdata",
+  "doris_password": "K0TvZ4VDK99k",
+  "doris_database": "ods",
+  "need_wal": "False"
+}

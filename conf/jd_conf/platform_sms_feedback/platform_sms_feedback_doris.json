@@ -1,0 +1,18 @@
+{
+  "pulsar_host": "pulsar://pulsar-cluster01-slb:6650",
+  "subscription": "bigdata_doris",
+  "topic": "persistent://xcrm/message-center/sms-feedback",
+  "timeout_millis": "5000",
+  "flush_interval": "30",
+  "insert_batch_num": "50000",
+  "logger_class_name": "bigdata_doris",
+  "base_path": "/data2/tmp/pulsar_receiver_data/data_dir/platform_sms_feedback",
+  "raw_parser": "rawdata_parser.tb_parser.new_sms_feedback_parser",
+  "doris_table": "ods.sms_feedback",
+  "doris_url": "10.20.111.236:8030,10.20.111.227:8030,10.20.111.226:8030",
+  "table_type": "doris",
+  "doris_user": "bigdata",
+  "doris_password": "K0TvZ4VDK99k",
+  "doris_database": "ods",
+  "need_wal": "False"
+}

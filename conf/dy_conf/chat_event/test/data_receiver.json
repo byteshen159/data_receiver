@@ -1,0 +1,16 @@
+{
+  "pulsar_host": "pulsar://pulsar-cluster01-slb:6650",
+  "subscription": "bigdata_dy_chat_event",
+  "topic": "persistent://rs/dialog/tb",
+  "timeout_millis": "5000",
+  "flush_interval":"1",
+  "insert_batch_num": "1",
+  "logger_class_name": "dy_chat_event_to_clickhouse",
+  "raw_parser": "rawdata_parser.dy_parser.dy_chat_event_parser",
+  "base_path": "/var/log/temp/data_receiver/dy/chat_event",
+  "clickhouse_sql": "insert into buffer.chat_event_buffer values",
+  "clickhouse_host": "clickhouse-test-slb",
+  "clickhouse_port": "9000",
+  "clickhouse_alt_hosts": "",
+  "table_type": "clickhouse"
+}

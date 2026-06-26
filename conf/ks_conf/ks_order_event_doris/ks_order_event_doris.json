@@ -1,0 +1,18 @@
+{
+  "pulsar_host": "pulsar://pulsar-cluster01-slb:6650",
+  "subscription": "bigdata_doris",
+  "topic": "persistent://zhongtai/trade/order_ks_all;",
+  "timeout_millis": "5000",
+  "flush_interval": "30",
+  "insert_batch_num": "50000",
+  "logger_class_name": "ks_order_event_doris",
+  "raw_parser": "rawdata_parser.ks_parser.ks_order_event_doris_parser",
+  "base_path": "/data2/tmp/pulsar_receiver_data/data_dir/ks_order_event_doris",
+  "doris_table": "ods.order_event",
+  "doris_url": "10.20.111.236:8030,10.20.111.227:8030,10.20.111.226:8030",
+  "table_type": "doris",
+  "doris_user": "bigdata",
+  "doris_password": "K0TvZ4VDK99k",
+  "doris_database": "ods",
+  "need_wal": "False"
+}

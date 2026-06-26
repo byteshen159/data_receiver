@@ -1,0 +1,18 @@
+{
+  "pulsar_host": "pulsar://pulsar-cluster01-slb:6650",
+  "subscription": "bigdata_no_reply_doris",
+  "topic": "persistent://rs/dialog/tb",
+  "timeout_millis": "5000",
+  "flush_interval": "30",
+  "insert_batch_num": "50000",
+  "logger_class_name": "mini_no_reply_logs_doris",
+  "raw_parser": "rawdata_parser.platform_parser.platform_no_reply_v2_doris_parser",
+  "base_path": "/data2/tmp/pulsar_receiver_data/data_dir/mini_no_reply_logs_doris",
+  "doris_table": "ods.no_reply_logs",
+  "doris_url": "10.22.131.1:8030,10.22.131.3:8030",
+  "table_type": "doris",
+  "doris_user": "bigdata",
+  "doris_password": "SH59No8snwRJ",
+  "doris_database": "ods",
+  "need_wal": "False"
+}

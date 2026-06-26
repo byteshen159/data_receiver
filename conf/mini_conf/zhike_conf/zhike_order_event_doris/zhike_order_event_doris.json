@@ -1,0 +1,18 @@
+{
+  "pulsar_host": "pulsar://pulsar-cluster01-slb:6650",
+  "subscription": "keban_doris",
+  "topic": "persistent://reminder/trade/order_tb_all",
+  "timeout_millis": "5000",
+  "flush_interval": "60",
+  "insert_batch_num": "50000",
+  "logger_class_name": "zhike_order_event_to_clickhouse",
+  "raw_parser": "rawdata_parser.tb_mini_parser.zhike_parser.zhike_order_event_doris_parser",
+  "base_path": "/data2/tmp/pulsar_receiver_data/data_dir/zhike_order_event1_doris",
+  "doris_table": "ods.kb_order_event",
+  "doris_url": "10.22.131.2:8030,10.22.131.1:8030,10.22.131.3:8030",
+  "table_type": "doris",
+  "doris_user": "zhike",
+  "doris_password": "Mk1ts0Tqi2c3",
+  "doris_database": "ods",
+  "need_wal": "False"
+}
